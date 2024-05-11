@@ -1,0 +1,2 @@
+Join us for the [Francesca Miranda trunk show, featuring the Spring/Summer 2025 wedding dress collection](https://www.nouvellevoguebridal.com/), hosted by Nouvelle Vogue Bridal Boutique from April 22- May 3, 2024. Discover the allure of our curated collection, from timeless classics to modern masterpieces, find the gown that speaks to your heart and embodies the essence of your love story. Don't miss your chance to try this stunning collection! Limited time only.
+![](https://www.nouvellevoguebridal.com/uploads/images/slides/16a1e1c8bbeb40cc91bd08db2680bac8.webp)
